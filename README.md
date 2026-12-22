@@ -10,9 +10,9 @@ Mass Media and Journalism graduate with postgraduate study in journalism (MACJ),
 
 ## Projects
 
-- [**Desi Football Journal**](https://www.instagram.com/desi_football_journal) — Football news and analysis, mainly Liverpool, on Instagram.
-- [**desi liverpool**](https://youtube.com/@siddharthtiwari852) — Football videos covering match analysis, tactics and player performances on YouTube.
-- [**The Sports Journal / Sports Blog**](https://www.sportsjournal.blogspot.com/?m=1) — Football and cricket previews, reviews, analysis and opinion.
+- [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/desi_football_journal) [**Desi Football Journal**](https://www.instagram.com/desi_football_journal) — Football news and analysis, mainly Liverpool.
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@siddharthtiwari852) [**desi liverpool**](https://youtube.com/@siddharthtiwari852) — Football videos covering match analysis, tactics and player performances.
+- [![Blogger](https://img.shields.io/badge/Blog-FF5722?logo=blogger&logoColor=white)](https://www.sportsjournal.blogspot.com/?m=1) [**The Sports Journal / Sports Blog**](https://www.sportsjournal.blogspot.com/?m=1) — Football and cricket previews, reviews, analysis and opinion.
 
 ## Featured Articles
 
@@ -60,9 +60,9 @@ S.V.P.V. Junior College, Mumbai
 
 ## AI Tools I Work With
 
-- ChatGPT
-- Claude
-- Gemini
+- [![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?logo=openai&logoColor=white)](https://chatgpt.com/) ChatGPT
+- [![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](https://claude.ai/) Claude
+- [![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=google-gemini&logoColor=white)](https://gemini.google.com/) Gemini
 
 <details>
 <summary>Tap to open a surprise</summary>
