@@ -25,14 +25,14 @@ Mass Media and Journalism graduate with postgraduate study in journalism (MACJ),
 ### Social Media Intern · Adgully
 Mumbai · February 2026 – May 2026
 
-- Managed LinkedIn and Instagram content.
+- Managed [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/) and [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/) content.
 - Covered live events and post-event social media.
 - Used AI-assisted tools for content and workflow.
 
 ### Admin Intern · RAAS Studio
 Mumbai · October 2024 – January 2025
 
-- Created and scheduled Instagram content for an artist.
+- Created and scheduled [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/) content for an artist.
 - Assisted with livestream setup and management.
 
 ## Skills
@@ -42,7 +42,7 @@ Mumbai · October 2024 – January 2025
 - Sports writing, scripting and storytelling
 - Social media content planning and publishing
 - Live-event and post-event social coverage
-- Instagram and LinkedIn page management
+- [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/) and [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/) page management
 - Audience engagement and digital content
 - Basic video editing and AI-assisted workflows
 - Hindi and English communication
@@ -67,6 +67,6 @@ S.V.P.V. Junior College, Mumbai
 <details>
 <summary>Tap to open a surprise</summary>
 
-⚽ Goal! You found it. Catch my football stories at [Desi Football Journal](https://www.instagram.com/desi_football_journal).
+⚽ Goal! You found it. Catch my football stories at [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/desi_football_journal) [Desi Football Journal](https://www.instagram.com/desi_football_journal).
 
 </details>
